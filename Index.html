@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Akinrujomu Emmanuel Oluwabamise – Portfolio</title>
+<meta name="claude:search" content="Personal portfolio of Bamzy, a Computer Science graduate of Adekunle Ajasin University, Nigeria. Dark hero with key results, project cards, work experience, research papers, skills and contact details. Looks like a modern developer and data portfolio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F3F5F8;--card:#FFFFFF;--ink:#101B2D;--mute:#53617A;--line:#D8DEE8;--accent:#2547D0;--gold:#FFB429;--chip:#E6EBFA;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0C131F;--card:#142034;--ink:#E9EEF6;--mute:#9DAAC0;--line:#243349;--accent:#8EA8FF;--chip:#1D2C47}}
+:root[data-theme="dark"]{--bg:#0C131F;--card:#142034;--ink:#E9EEF6;--mute:#9DAAC0;--line:#243349;--accent:#8EA8FF;--chip:#1D2C47}
+html{scroll-padding-top:70px;scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.65 "IBM Plex Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;margin:0;line-height:1.1}
+.wrap{max-width:1000px;margin:0 auto;padding:0 24px}
+nav{position:sticky;top:0;z-index:20;background:#0B1B3A;color:#fff;padding-top:env(safe-area-inset-top,0px)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:56px;gap:16px}
+nav b{font-family:"Bricolage Grotesque",sans-serif;font-size:1.15rem;white-space:nowrap}
+nav ul{display:flex;gap:20px;list-style:none;margin:0;padding:0;overflow-x:auto}
+nav a{color:#C9D5F2;text-decoration:none;font-size:.95rem;white-space:nowrap}
+nav a:hover{color:var(--gold)}
+.hero{background:#0B1B3A;color:#fff;background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:44px 44px;padding:72px 0 64px}
+.eyebrow{display:inline-block;color:var(--gold);font-weight:500;letter-spacing:.08em;text-transform:uppercase;font-size:.85rem;margin-bottom:16px}
+h1{font-size:clamp(2.4rem,7.5vw,4.8rem);font-weight:800;letter-spacing:-.02em;max-width:12em}
+h1 span{color:var(--gold)}
+.lead{font-size:1.2rem;color:#C9D5F2;max-width:36em;margin:20px 0 30px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:12px 20px;border-radius:6px;text-decoration:none;font-weight:500;border:2px solid #fff;color:#fff}
+.btn.p{background:var(--gold);border-color:var(--gold);color:#0B1B3A}
+.btn:hover{transform:translateY(-2px)}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:48px}
+.stat{border-top:3px solid var(--gold);padding-top:12px}
+.stat b{font:800 2.2rem/1 "Bricolage Grotesque",sans-serif;display:block}
+.stat small{color:#B5C3E4;font-size:.85rem;line-height:1.35;display:block;margin-top:6px}
+section{padding:64px 0 0}
+h2{font-size:2rem;font-weight:800;margin-bottom:24px}
+h2::after{content:"";display:block;width:48px;height:4px;background:var(--gold);margin-top:10px;border-radius:2px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:24px;transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-4px);box-shadow:0 10px 24px rgba(11,27,58,.14)}
+.card.wide{grid-column:1/-1;border-left:6px solid var(--accent)}
+h3{font-size:1.35rem;font-weight:700;margin-bottom:4px}
+.tag{color:var(--accent);font-weight:500;font-size:.9rem;margin:0 0 12px}
+.card p{margin:0 0 10px;color:var(--mute)}
+ul{margin:0;padding-left:20px}
+li{margin-bottom:6px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chips span{background:var(--chip);color:var(--accent);padding:4px 12px;border-radius:99px;font-size:.85rem;font-weight:500}
+.tl{border-left:3px solid var(--accent);padding-left:24px;margin-left:6px}
+.tl .card{margin-bottom:0}
+.skills{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.skills h3{font-size:1.05rem;margin-bottom:8px}
+.contact{margin-top:64px;background:#0B1B3A;color:#fff;padding:56px 0;text-align:center}
+.contact h2{margin-bottom:12px}
+.contact h2::after{margin:10px auto 0}
+.contact p{color:#C9D5F2;margin:0 0 24px}
+footer{background:#0B1B3A;color:#8FA0C4;text-align:center;padding:0 0 28px;font-size:.9rem}
+@media (max-width:760px){.stats{grid-template-columns:repeat(2,1fr)}.grid,.skills{grid-template-columns:1fr}nav ul{gap:14px}.hero{padding-top:48px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><b>Bamzy</b><ul>
+<li><a href="#projects">Projects</a></li><li><a href="#experience">Experience</a></li><li><a href="#research">Research</a></li><li><a href="#skills">Skills</a></li><li><a href="#contact">Contact</a></li>
+</ul></div></nav>
+
+<header class="hero"><div class="wrap">
+<span class="eyebrow">Computer Science graduate · AAUA, Nigeria</span>
+<h1>Akinrujomu Emmanuel <span>Oluwabamise</span></h1>
+<p class="lead">I build web applications and machine-learning tools that solve everyday problems, from campus maintenance to customer support.</p>
+<div class="btns"><a class="btn p" href="mailto:akinrujomuemmanuel89@gmail.com">Email me</a><a class="btn" href="https://github.com/Bamise-gif" target="_blank" rel="noopener">GitHub</a><a class="btn" href="https://www.linkedin.com/in/akinrujomu-emmanuel-070588375/" target="_blank" rel="noopener">LinkedIn</a><a class="btn" href="#projects">See my work</a></div>
+<div class="stats">
+<div class="stat"><b>94.5%</b><small>of simulated faults caught by AAUA Keeper (137 of 145)</small></div>
+<div class="stat"><b>0.986</b><small>ROC-AUC, CampusPulse maintenance model</small></div>
+<div class="stat"><b>0.87</b><small>F1 score, TinyBERT emotion classifier</small></div>
+<div class="stat"><b>2</b><small>first-author research papers</small></div>
+</div></div></header>
+
+<main class="wrap">
+<section id="projects"><h2>Projects</h2>
+<div class="grid">
+<article class="card wide">
+<h3>AAUA Keeper</h3><p class="tag">Final year project · group of four · backend developer</p>
+<p>A web application that watches campus machines (generator, pump, air conditioner, fans), names developing faults and opens work orders for technicians.</p>
+<ul>
+<li>Built the Node.js and Express server and a 9-table SQLite database.</li>
+<li>Secure login with bcrypt and signed tokens, role-based access, staff codes and student sign-up approval.</li>
+<li>Connected two Python machine-learning services and built the automatic alert-to-work-order workflow.</li>
+<li>Team result: 137 of 145 simulated faults caught, median warning of 10.6 to 17.0 days. Data were simulated and anchored to real datasets.</li>
+</ul>
+<div class="chips"><span>Node.js</span><span>Express</span><span>SQLite</span><span>React</span><span>Python</span></div>
+<p style="margin:14px 0 0"><a href="https://github.com/Bamise-gif/Project-II" target="_blank" rel="noopener" style="color:var(--accent);font-weight:500">View the code on GitHub →</a></p>
+</article>
+<article class="card"><h3>CampusPulse</h3><p class="tag">Predictive maintenance</p>
+<p>Spots failing campus equipment before it breaks, using sensor data.</p>
+<ul><li>Five-layer architecture, sensors to dashboard.</li><li>Isolation Forest and Random Forest pipeline, 0.986 ROC-AUC on synthetic data.</li><li>React admin dashboard.</li></ul>
+<div class="chips"><span>Python</span><span>scikit-learn</span><span>React</span></div></article>
+<article class="card"><h3>IRO</h3><p class="tag">Issues Reporting Outlet</p>
+<p>A platform for AAUA students and host-community residents to report and resolve issues.</p>
+<ul><li>Questionnaire, fishbone analysis and UML use cases.</li><li>Full Software Requirements Specification.</li><li>Working front-end prototype.</li></ul>
+<div class="chips"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>UML</span></div></article>
+<article class="card wide" style="border-left-color:var(--gold)"><h3>Usability studies</h3><p class="tag">Human-Computer Interaction</p>
+<p>Heuristic evaluation of the AAUA AVERS portal, design of LawFood (a food-ordering app) with wireframes, and usability analysis of WhatsApp and OPay.</p></article>
+</div></section>
+
+<section id="experience"><h2>Experience</h2>
+<div class="tl"><article class="card"><h3>Data Analyst Intern</h3>
+<p class="tag">Camanda Technologies, Lagos · March 2025 – September 2025</p>
+<ul>
+<li>Cleaned, validated and organised raw business data in Excel using formulas, lookups and pivot tables.</li>
+<li>Wrote SQL queries to extract, join and summarise data, and analysed it to identify trends and patterns.</li>
+<li>Built dashboards and reports in Power BI to present key figures and findings to the team.</li>
+</ul>
+<div class="chips"><span>Excel</span><span>Power BI</span><span>SQL</span></div></article></div></section>
+
+<section id="research"><h2>Research</h2>
+<div class="grid">
+<article class="card wide" style="border-left-color:var(--gold)"><p class="tag">Presented a paper at</p>
+<h3 style="font-size:1.15rem">1st International Conference on Emerging Computing Applications and Technologies</h3>
+<p>Federal University of Technology Akure, 15–16 July 2026.</p></article>
+<article class="card"><p class="tag">First author</p><h3 style="font-size:1.15rem">Machine Learning-Based Predictive Maintenance Framework for Smart University Facilities</h3>
+<p>Random Forest, XGBoost and SVM compared, with a React monitoring dashboard.</p></article>
+<article class="card"><p class="tag">First author</p><h3 style="font-size:1.15rem">Real-Time Emotion Classification from Text in Customer Support Systems</h3>
+<p>Distilled TinyBERT model: F1 0.87 at about 15 ms inference on CPU.</p></article>
+</div></section>
+
+<section id="skills"><h2>Skills</h2>
+<div class="skills">
+<div class="card"><h3>Programming</h3><div class="chips" style="margin:0"><span>Python</span><span>JavaScript</span><span>HTML</span><span>CSS</span></div></div>
+<div class="card"><h3>Front end</h3><div class="chips" style="margin:0"><span>React</span><span>Responsive design</span><span>lucide-react</span></div></div>
+<div class="card"><h3>Machine learning</h3><div class="chips" style="margin:0"><span>scikit-learn</span><span>XGBoost</span><span>Anomaly detection</span><span>Data analysis</span><span>Excel</span><span>Power BI</span><span>SQL</span></div></div>
+<div class="card"><h3>Design and docs</h3><div class="chips" style="margin:0"><span>Wireframing</span><span>UML</span><span>SRS writing</span><span>Technical writing</span></div></div>
+</div>
+<p style="margin-top:20px;color:var(--mute)"><b style="color:var(--ink)">Education:</b> B.Sc. Computer Science, Adekunle Ajasin University, Akungba-Akoko. Graduated 2026.</p>
+</section>
+</main>
+
+<section id="contact" class="contact" style="padding-top:56px"><div class="wrap">
+<h2>Let’s work together</h2>
+<p>Open to graduate roles, internships and collaborations in software development and data work.</p>
+<div class="btns" style="justify-content:center"><a class="btn p" href="mailto:akinrujomuemmanuel89@gmail.com">akinrujomuemmanuel89@gmail.com</a><a class="btn" href="tel:+2347025345924">+234 702 534 5924</a><a class="btn" href="https://github.com/Bamise-gif" target="_blank" rel="noopener">GitHub</a><a class="btn" href="https://www.linkedin.com/in/akinrujomu-emmanuel-070588375/" target="_blank" rel="noopener">LinkedIn</a></div>
+</div></section>
+<footer>© Akinrujomu Emmanuel Oluwabamise</footer>
+</body>
+</html>
